@@ -1,1 +1,1 @@
-Welcome to the dev-php-nuke-evolution-xtreme wiki!
+Welcome to the PHP-Nuke Evolution Xtreme wiki!
